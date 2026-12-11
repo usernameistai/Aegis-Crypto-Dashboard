@@ -106,6 +106,18 @@ const App: FC = () => {
     document.body.className = themeConfig[currentIndex].className;
   }, [currentIndex]);
 
+  {/* Colours and useEffects for standalone app */}
+  useEffect(() => {
+    const metaThemeColours = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
+
+    if (!metaThemeColours) return;
+
+    metaThemeColours.setAttribute(
+      "content", 
+      themeConfig[currentIndex]?.hex ?? ""
+    );
+  }, [currentIndex]);
+
   {/* useEffects for Errors */}
   useEffect(() => {
     if ( isCoinsError || isTrendsError || isPriceDataError ) {
