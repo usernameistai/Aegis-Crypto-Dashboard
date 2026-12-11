@@ -6,10 +6,10 @@ export interface Theme {
 
 export const themeConfig: Theme[] = [
   { label: 'Default', className: 'background', hex: "#D0D5D8" },
-  { label: 'Night', className: 'background-nighttime', hex: "555891" },
+  { label: 'Night', className: 'background-nighttime', hex: "#555891" },
   { label: 'Spring', className: 'background-spring', hex: "#7C99D4" },
   { label: 'Summer', className: 'background-summer', hex: "#4A88E1" },
-  { label: 'Autumn', className: 'background-autumn', hex: "#8483E3" },
+  { label: 'Autumn', className: 'background-autumn', hex: "#7AA8DA" },
   { label: 'Winter', className: 'background-winter', hex: "#80B0E2" },
 ];
 
